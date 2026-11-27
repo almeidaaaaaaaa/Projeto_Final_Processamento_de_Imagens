@@ -24,14 +24,14 @@ Abordagem 2 do enunciado: **CNN pré-treinada com fine-tuning**.
 - **Bibliotecas:** TensorFlow/Keras, Scikit-learn, NumPy, Matplotlib, Seaborn.
 
 ## Links
-- Repositório (código + vídeo, sem o dataset): *(colar link)*
+- Repositório (código + vídeo, sem o dataset): *https://github.com/almeidaaaaaaaa/Projeto_Final_Processamento_de_Imagens/edit/main/README.md*
 - Vídeo de apresentação: *(colar link)*
-- Dataset: https://www.tensorflow.org/datasets/catalog/tf_flowers (download direto usado no notebook: https://storage.googleapis.com/download.tensorflow.org/example_images/flower_photos.tgz)
+- Dataset: https://www.tensorflow.org/datasets/catalog/tf_flowers
 
 ## Resultados
 - Acurácia no teste: **92.74%**
 
 ## Instruções de uso
-1. Abrir `projeto_final_efficientnet.ipynb` no Google Colab.
+1. Abrir `projeto_final_processamento_de_imagens.ipynb` no Google Colab.
 2. Menu *Ambiente de execução → Alterar tipo de ambiente de execução → GPU (T4)*.
 3. Executar *Ambiente de execução → Executar tudo*. O dataset é baixado automaticamente.
