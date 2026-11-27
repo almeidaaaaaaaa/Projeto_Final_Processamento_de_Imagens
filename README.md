@@ -25,7 +25,7 @@ Abordagem 2 do enunciado: **CNN pré-treinada com fine-tuning**.
 
 ## Links
 - Repositório (código + vídeo, sem o dataset): *https://github.com/almeidaaaaaaaa/Projeto_Final_Processamento_de_Imagens/edit/main/README.md*
-- Vídeo de apresentação: *(colar link)*
+- Vídeo de apresentação: *(https://drive.google.com/file/d/1MPsnTfF8YJsdYmJy7tIlXKogTVhXB99H/view?usp=drive_link)*
 - Dataset: https://www.tensorflow.org/datasets/catalog/tf_flowers
 
 ## Resultados
